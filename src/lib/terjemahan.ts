@@ -58,9 +58,9 @@ export const translations = {
             sourceCode: "Code",
             items: [
                 {
-                    category: "E-COMMERCE",
-                    title: "Aura Store",
-                    description: "A modern e-commerce platform offering a seamless shopping experience with an elegant UI, fast performance, and responsive design. Built for scalability and user engagement.",
+                    category: "RIDE-SHARING",
+                    title: "SIPOLIN",
+                    description: "A modern ride-sharing and on-demand service application designed specifically to simplify mobility and daily activities around the campus. It offers a seamless booking experience with an elegant UI, fast performance, and a fully responsive design.",
                     stats: [
                         { value: "100%", label: "Responsive" },
                         { value: "98%", label: "Uptime" },
@@ -68,14 +68,14 @@ export const translations = {
                     ],
                     tech: ["React", "TypeScript", "Tailwind CSS", "Vite", "Zustand"],
                     caseStudy: "Read Case Study",
-                    liveUrl: "https://aura-store-ecommerce.vercel.app",
+                    liveUrl: "https://sipolin.my.id/",
                     codeUrl: "https://github.com/Fasido/",
                     image: "/ecommerce.png",
                     caseStudyContent: {
-                        overview: "This project aims to revolutionize the local online shopping experience by building a highly responsive Headless e-commerce platform. The primary focus is on page load metrics and an intuitive checkout flow to maximize customer retention.",
-                        challenges: "Handling a persistent shopping cart state management cycle on the client side, while keeping the initial rendering time under 1 second on mobile devices.",
-                        solutions: "Built an SPA architecture with React and Vite for instant asset delivery. Utilized Zustand for lightweight state management without boilerplate, and Tailwind CSS for a modular design system.",
-                        results: "Achieved high performance metrics with load speeds under 1 second. Seamless UI interactions without page reloads successfully reduced customer bounce rates."
+                        overview: "This project aims to revolutionize campus mobility by building a fast and highly responsive ride-sharing and on-demand platform. The primary focus is on an intuitive booking flow and fast load times to maximize user convenience.",
+                        challenges: "Managing real-time state for ride requests on the client side while keeping the initial rendering time under 1 second on mobile devices.",
+                        solutions: "Built an SPA architecture with React and Vite for instant asset delivery. Utilized Zustand for lightweight state management and Tailwind CSS for a modular design system.",
+                        results: "Achieved high performance metrics with load speeds under 1 second. Seamless UI interactions without page reloads successfully increased active student users."
                     }
                 },
                 {
@@ -262,7 +262,7 @@ export const translations = {
             sourceCode: "Code",
             items: [
                 {
-                    category: "E-COMMERCE",
+                    category: "RIDE-SHARING",
                     title: "SIPOLIN",
                     description: "Aplikasi ride-sharing dan layanan on-demand modern yang dirancang khusus untuk mempermudah mobilitas dan aktivitas harian di lingkungan kampus. Menawarkan pengalaman pemesanan yang mulus dengan antarmuka (UI) elegan, performa cepat, dan desain yang sepenuhnya responsif. Dibangun untuk memberikan solusi instan dalam interaksi pengguna, mulai dari transportasi hingga layanan titip beli.",
                     stats: [
