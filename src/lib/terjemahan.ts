@@ -180,7 +180,7 @@ export const translations = {
             title: "Let's Collaborate",
             subtitle: "Have a project in mind? Let's work together to create something amazing.",
             directEmail: "Direct Email",
-            email: "muhanwar.ipuh@gmail.com",
+            email: "Fasidosir@gmail.com",
             socialLinks: "Social Links",
             form: {
                 name: "Name",
