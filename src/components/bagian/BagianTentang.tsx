@@ -90,7 +90,7 @@ function IDCard({ t }: { t: { about: { name: string; discordUser: string; online
       className="w-full h-[320px] sm:h-[400px] rounded-[32px] overflow-hidden relative shadow-2xl border border-zinc-700 bg-zinc-900"
     >
       <Image
-        src="/profile.jpg"
+        src="/profileido.jpg"
         alt="Profile"
         fill
         className="object-cover"

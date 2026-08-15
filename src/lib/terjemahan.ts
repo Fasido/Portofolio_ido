@@ -79,47 +79,26 @@ export const translations = {
                     }
                 },
                 {
-                    category: "ARTIFICIAL INTELLIGENCE",
-                    title: "Fitmind AI",
-                    description: "An AI-powered health and fitness application that provides intelligent recommendations. Features personalized insights and a smart assistant to guide your wellness journey.",
+                    category: "LEARNING & JOBFINDER",
+                    title: "MyUpskillio",
+                    description: "An integrated learning and job-finder platform designed to help users upskill and discover career opportunities. Built with a robust backend to seamlessly handle course management and job portals.",
                     stats: [
                         { value: "Active", label: "Development" },
-                        { value: "2 sec", label: "AI Response" },
-                        { value: "3+", label: "AI Features" },
+                        { value: "Secure", label: "Authentication" },
+                        { value: "Fast", label: "Performance" },
                     ],
-                    tech: ["React Native", "Google Gemini API", "Firebase", "Tailwind"],
-                    caseStudy: "Read Case Study",
-                    liveUrl: "https://fitmind-ai.up.railway.app",
-                    codeUrl: "https://github.com/HanifHawari/ProjectPDMLLM",
-                    image: "/fitness.png",
-                    caseStudyContent: {
-                        overview: "Developing a next-generation virtual health assistant that not only tracks passive metrics but proactively provides context-based recommendations using Generative AI.",
-                        challenges: "Keeping AI response latency low on the mobile app, and designing a data architecture capable of synchronizing user health profiles in real-time across devices.",
-                        solutions: "Integrated Google Gemini API through a decentralized architecture using Firebase. Built a reactive conversational interface and smooth data transition animations using React Native.",
-                        results: "The app delivers highly personalized health insights and workout advice with response latencies under 2 seconds, creating a truly realistic AI personal trainer experience."
-                    }
-                },
-                {
-                    category: "LANDING PAGE",
-                    title: "Kopi Josjis",
-                    description: "A visually appealing website for a local coffee shop. Features a dynamic menu display, responsive design, and an elegant aesthetic to attract coffee enthusiasts.",
-                    stats: [
-                        { value: "10+", label: "Menu Items" },
-                        { value: "100%", label: "Responsive" },
-                        { value: "1 sec", label: "Load Time" },
-                    ],
-                    tech: ["HTML5", "laravel","PHP", "MySQL"],
+                    tech: ["Laravel", "PHP", "MySQL", "JavaScript", "Tailwind CSS"],
                     caseStudy: "Read Case Study",
                     liveUrl: "https://myupskillio.com",
-                    codeUrl: "https://github.com/fasido",
-                    image: "/cms.png",
+                    codeUrl: "https://github.com/Fasido/",
+                    image: "/myupskillio.png",
                     caseStudyContent: {
-                        overview: "Digitalizing the Kopi Josjis brand identity through a custom web platform. The goal is to create an interactive digital representation while facilitating dynamic daily menu updates by shop staff.",
-                        challenges: "The client required an extremely simple content management backend (CMS) with no steep learning curve, yet the frontend performance had to match modern web standards.",
-                        solutions: "Designed a lightweight backend architecture with PHP and MySQL for a custom CMS. The frontend was built with a mobile-first approach using Vanilla JavaScript and pure CSS to minimize payload size.",
-                        results: "The website achieved maximum performance scores. The highly intuitive admin panel now allows staff to update menu availability and pricing in seconds without technical assistance."
+                        overview: "MyUpskillio was developed to bridge the gap between education and employment by providing an all-in-one platform for comprehensive learning and job hunting.",
+                        challenges: "Building a complex database structure capable of efficiently handling both course progress tracking for students and application pipelines for job seekers.",
+                        solutions: "Utilized Laravel and PHP to create a secure, scalable MVC backend architecture. Integrated MySQL for reliable relational data management and Tailwind CSS for a highly responsive user interface.",
+                        results: "Delivered a seamless user experience with fast load times and intuitive navigation, making upskilling and job hunting highly accessible for users."
                     }
-                },
+                }
             ],
         },
         achievements: {
@@ -130,11 +109,12 @@ export const translations = {
                 {
                     category: "ALL PRESTASI",
                     title: "MOBILE LEGENDS",
-                    description: "Successfully reached the Immortal rank in Mobile Legends with a total of 324 matches and a 65.74% win rate in Season 40.",
+                    description: "Successfully reached the Immortal rank in Mobile Legends with a total of 505 matches and a 63% win rate in Season 34. Mastered several Roamer heroes, achieving Top 7 in West Java Province and reaching the Top Indonesia leaderboards.",
                     stats: [
-                        { value: "35", label: "WIN STREAK" },
-                        { value: "52.76%", label: "WR ALL SEASON" },
-                        { value: "594", label: "ALL SKIN" },
+                        { value: "505", label: "MATCHES" },
+                        { value: "63%", label: "WIN RATE" },
+                        { value: "5049", label: "MMR" },
+                        { value: "TOP 7", label: "WEST JAVA" },
                     ],
                     archiveLabel: "PHOTO ARCHIVE",
                     archiveTap: "Click to open folder",
@@ -284,7 +264,7 @@ export const translations = {
                 {
                     category: "E-COMMERCE",
                     title: "SIPOLIN",
-                    description: "adalah aplikasi ride-sharing dan layanan on-demand modern yang dirancang khusus untuk mempermudah mobilitas dan aktivitas harian di lingkungan kampus. Menawarkan pengalaman pemesanan yang mulus dengan antarmuka (UI) elegan, performa cepat, dan desain yang sepenuhnya responsif. Dibangun untuk memberikan solusi instan dalam interaksi pengguna, mulai dari transportasi hingga layanan titip beli.",
+                    description: "Aplikasi ride-sharing dan layanan on-demand modern yang dirancang khusus untuk mempermudah mobilitas dan aktivitas harian di lingkungan kampus. Menawarkan pengalaman pemesanan yang mulus dengan antarmuka (UI) elegan, performa cepat, dan desain yang sepenuhnya responsif. Dibangun untuk memberikan solusi instan dalam interaksi pengguna, mulai dari transportasi hingga layanan titip beli.",
                     stats: [
                         { value: "100%", label: "Responsif" },
                         { value: "98%", label: "Uptime" },
@@ -303,47 +283,26 @@ export const translations = {
                     }
                 },
                 {
-                    category: "KECERDASAN BUATAN",
-                    title: "Fitmind AI",
-                    description: "Aplikasi kesehatan dan kebugaran bertenaga AI yang menyediakan rekomendasi cerdas. Dilengkapi wawasan yang dipersonalisasi dan asisten pintar untuk memandu perjalanan kesehatan Anda.",
+                    category: "LEARNING & JOBFINDER",
+                    title: "MyUpskillio",
+                    description: "Platform pembelajaran dan pencarian kerja terintegrasi yang dirancang untuk membantu pengguna meningkatkan keterampilan dan menemukan peluang karier. Dibangun dengan backend tangguh untuk manajemen kursus dan portal lowongan kerja.",
                     stats: [
                         { value: "Aktif", label: "Pengembangan" },
-                        { value: "2 dtk", label: "Respons AI" },
-                        { value: "3+", label: "Fitur AI" },
+                        { value: "Aman", label: "Autentikasi" },
+                        { value: "Cepat", label: "Performa" },
                     ],
-                    tech: ["React Native", "Google Gemini API", "Firebase", "Tailwind"],
+                    tech: ["Laravel", "PHP", "MySQL", "JavaScript", "Tailwind CSS"],
                     caseStudy: "Baca Studi Kasus",
-                    liveUrl: "https://fitmind-ai.up.railway.app",
-                    codeUrl: "https://github.com/HanifHawari/ProjectPDMLLM",
-                    image: "/fitness.png",
+                    liveUrl: "https://myupskillio.com",
+                    codeUrl: "https://github.com/Fasido/",
+                    image: "/myupskillio.png",
                     caseStudyContent: {
-                        overview: "Mengembangkan asisten kesehatan virtual generasi berikutnya yang tidak hanya melacak metrik pasif, tetapi secara proaktif memberikan rekomendasi berbasis konteks menggunakan AI Generatif.",
-                        challenges: "Menjaga latensi respons AI tetap rendah di aplikasi mobile, serta merancang arsitektur data yang mampu menyinkronkan profil kesehatan pengguna secara real-time antar perangkat.",
-                        solutions: "Mengintegrasikan Google Gemini API melalui arsitektur terdesentralisasi menggunakan Firebase. Membangun antarmuka percakapan reaktif dan animasi transisi data yang smooth menggunakan React Native.",
-                        results: "Aplikasi mampu memberikan insight kesehatan dan saran latihan sangat personal dengan latensi respons di bawah 2 detik, menciptakan pengalaman pelatih pribadi AI yang terasa nyata."
+                        overview: "MyUpskillio dikembangkan untuk menjembatani kesenjangan antara pendidikan dan dunia kerja dengan menyediakan platform terpadu untuk pembelajaran dan pencarian kerja.",
+                        challenges: "Membangun struktur database kompleks yang mampu menangani pelacakan kemajuan kursus bagi siswa serta alur lamaran pekerjaan secara bersamaan dan efisien.",
+                        solutions: "Menggunakan Laravel dan PHP untuk arsitektur backend MVC yang aman dan skalabel. Mengintegrasikan MySQL untuk manajemen data relasional yang andal dan Tailwind CSS untuk UI yang responsif.",
+                        results: "Memberikan pengalaman pengguna yang mulus dengan waktu muat yang cepat dan navigasi intuitif, membuat peningkatan keterampilan dan pencarian kerja menjadi sangat mudah diakses."
                     }
-                },
-                {
-                    category: "HALAMAN LANDAS",
-                    title: "Kopi Josjis",
-                    description: "Situs web yang menarik secara visual untuk kedai kopi lokal. Menampilkan menu dinamis, desain responsif, dan estetika elegan untuk menarik pecinta kopi.",
-                    stats: [
-                        { value: "10+", label: "Item Menu" },
-                        { value: "100%", label: "Responsif" },
-                        { value: "1 dtk", label: "Waktu Muat" },
-                    ],
-                    tech: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
-                    caseStudy: "Baca Studi Kasus",
-                    liveUrl: "https://kopijosjis.vercel.app",
-                    codeUrl: "https://github.com/HanifHawari/coffeeshop",
-                    image: "/cms.png",
-                    caseStudyContent: {
-                        overview: "Digitalisasi identitas merek Kopi Josjis melalui platform web kustom. Tujuannya adalah menciptakan representasi digital interaktif sekaligus memfasilitasi pembaruan menu harian secara dinamis oleh staf kedai.",
-                        challenges: "Klien membutuhkan sistem backend manajemen konten (CMS) yang sangat sederhana tanpa kurva belajar yang curam, namun performa frontend harus tetap setara dengan standar web modern.",
-                        solutions: "Merancang arsitektur backend ringan dengan PHP dan MySQL untuk CMS kustom. Frontend dibangun dengan pendekatan mobile-first menggunakan Vanilla JavaScript dan CSS murni untuk meminimalkan ukuran payload.",
-                        results: "Situs web mencapai skor performa maksimal. Panel admin yang sangat intuitif kini memungkinkan staf memperbarui ketersediaan menu dan harga dalam hitungan detik tanpa bantuan teknis."
-                    }
-                },
+                }
             ],
         },
         achievements: {
@@ -354,11 +313,12 @@ export const translations = {
                 {
                     category: "ALL PRESTASI",
                     title: "MOBILE LEGENDS",
-                    description: "Berhasil mencapai rank Immortal di Mobile Legends dengan total 324 match dan win rate 65.74% pada season 40.",
+                    description: "Berhasil mencapai rank Immortal di Mobile Legends dengan total 505 pertandingan dan win rate 63% pada season 34. Menguasai beberapa hero Roamer hingga mencapai Top 7 Provinsi Jawa Barat bahkan menembus leaderboard Top Indonesia.",
                     stats: [
-                        { value: "35", label: "WIN STREAK" },
-                        { value: "52.76%", label: "WR ALL SEASON" },
-                        { value: "594", label: "TOTAL SKIN" },
+                        { value: "505", label: "PERTANDINGAN" },
+                        { value: "63%", label: "WIN RATE" },
+                        { value: "5049", label: "MMR" },
+                        { value: "TOP 7", label: "JAWA BARAT" },
                     ],
                     archiveLabel: "ARSIP FOTO",
                     archiveTap: "Ketuk untuk buka folder",
