@@ -170,14 +170,16 @@ export default function BagianAktivitas() {
                   </div>
                 </div>
 
-                <div className="akt-photos grid grid-cols-2 gap-px border-t lg:border-t-0 lg:border-l">
+                <div className="akt-photos grid grid-cols-2 gap-px border-t lg:border-t-0 lg:border-l lg:min-h-[32rem] lg:grid-rows-[1.35fr_1fr]">
                   {item.photos.map((photo, i) => (
                     <button
                       key={i}
                       onClick={() => setActivePhoto(photo)}
                       aria-label={`${t.activities.viewPhoto}: ${photo.caption}`}
                       className={`akt-photo group relative overflow-hidden text-left ${
-                        i === 0 ? "col-span-2 h-56 sm:h-72" : "h-56 sm:h-64"
+                        i === 0
+                          ? "col-span-2 h-56 sm:h-72 lg:h-auto"
+                          : "h-56 sm:h-64 lg:h-auto"
                       }`}
                     >
                       <Image
