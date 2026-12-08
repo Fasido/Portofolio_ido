@@ -61,7 +61,7 @@ export const translations = {
                 {
                     category: "MARKETPLACE",
                     title: "Mall UMKM",
-                    description: "A marketplace that connects local MSMEs (UMKM) directly with buyers across Indonesia. It brings physical products, digital products (credit and data packages), instant food orders, promos, and store stories into a single place, with secure payment and trackable shipping.",
+                    description: "A mobile-first marketplace that connects local MSMEs (UMKM) directly with buyers across Indonesia. Physical products, digital products (credit and data packages), instant food orders, promos, and store stories all live in one place. Fully integrated with a payment gateway for secure, convenient checkout, and with shipping support for major couriers such as J&T, JNE, SiCepat, and GoSend (Gojek), complete with real-time order tracking.",
                     stats: [
                         { value: "5", label: "Modules" },
                         { value: "3 + 1", label: "Roles + Partner" },
@@ -75,8 +75,8 @@ export const translations = {
                     caseStudyContent: {
                         overview: "Mall UMKM is a mobile-first marketplace where MSME owners open their own stores and buyers shop directly from the makers. The platform has buyer, seller, and admin roles, plus Partner (affiliator) accounts, and is organized into Products, UMKM Digital, UMKM Instan, UMKM Promo, and UMKM Cerita.",
                         challenges: "Handling several kinds of orders (physical, digital, and instant food) in one checkout, while keeping payments, shipping, and each party's share of the profit consistent and auditable.",
-                        solutions: "Built a modular Laravel backend with payments via QRIS, bank transfer, and UMKM Pay wallet, shipping and tracking integration, product moderation, admin-seller chat, verified store reviews from completed orders, and a profit-sharing system that records every split as a ledger entry.",
-                        results: "A working platform with verified stores, secure payment, and trackable shipping, still under active development with new features shipped in phases."
+                        solutions: "Built a modular Laravel backend with an integrated payment gateway (QRIS, bank transfer, and UMKM Pay wallet), shipping integration with couriers J&T, JNE, SiCepat, and GoSend (Gojek) including shipment tracking, product moderation, admin-seller chat, verified store reviews from completed orders, and a profit-sharing system that records every split as a ledger entry.",
+                        results: "A working platform with verified stores, secure payments through an integrated payment gateway, and delivery through J&T, JNE, SiCepat, and GoSend (Gojek) with trackable shipping, still under active development with new features shipped in phases."
                     }
                 },
                 {
@@ -173,21 +173,21 @@ export const translations = {
                 },
                 {
                     category: "MENTOR & SPEAKER",
-                    title: "Digital Marketing Mentor",
+                    title: "Digital Marketing Mentor — Siap Kerja SkillHub Program",
                     organization: "Siap Kerja SkillHub Kemnaker",
                     period: "November 2026 · 5 days",
-                    description: "Served as a mentor and speaker in the Siap Kerja SkillHub program by the Ministry of Manpower (Kemnaker), delivering a five-day Digital Marketing course in Cirebon Regency. The sessions combined theory with hands-on practice to help participants become job-ready in the digital world.",
+                    description: "Entrusted as a mentor and speaker in the Siap Kerja SkillHub program organized by the Indonesian Ministry of Manpower (Kemnaker) in Cirebon Regency. Over five days, I delivered a Digital Marketing training to equip participants with the digital marketing skills the job market demands, combining concept presentations, hands-on practice, and individual assignments.",
                     highlights: [
-                        "Delivered Digital Marketing material over 5 days, including digital customer service.",
-                        "Guided practice sessions and individual assignments such as competitor analysis.",
+                        "Delivered Digital Marketing material over 5 days, covering digital customer service as well as customer care and complaint handling.",
+                        "Guided hands-on practice sessions so participants could apply the material in real situations.",
+                        "Assigned individual competitor analysis tasks to sharpen participants’ market-reading skills.",
+                        "Mentored participants and provided guidance throughout the training.",
                     ],
                     tags: ["Digital Marketing", "Customer Service", "Mentoring", "Training"],
                     photos: [
-                        { src: "/aktivitas-skillhub-1.jpg", caption: "Delivering the Digital Marketing material" },
-                        { src: "/aktivitas-skillhub-2.jpg", caption: "Hands-on practice session with participants" },
-                        { src: "/aktivitas-skillhub-3.jpg", caption: "Participants working on a competitor analysis task" },
-                        { src: "/aktivitas-skillhub-4.jpg", caption: "Digital customer service session" },
-                        { src: "/aktivitas-skillhub-5.jpg", caption: "Group photo with the participants" },
+                        { src: "/aktivitas-skillhub-1.jpg", caption: "Delivering the Digital Marketing material to participants" },
+                        { src: "/aktivitas-skillhub-4.jpg", caption: "Presenting the digital customer service material" },
+                        { src: "/aktivitas-skillhub-5.jpg", caption: "Group photo with the training participants" },
                     ],
                 },
             ],
@@ -330,7 +330,7 @@ export const translations = {
                 {
                     category: "MARKETPLACE",
                     title: "Mall UMKM",
-                    description: "Marketplace yang menghubungkan UMKM lokal langsung dengan pembeli di seluruh Indonesia. Produk fisik, produk digital (pulsa dan kuota), pesanan makanan instan, promo, hingga cerita toko hadir dalam satu tempat, dengan pembayaran aman dan pengiriman yang bisa dilacak.",
+                    description: "Marketplace mobile-first yang menghubungkan UMKM lokal langsung dengan pembeli di seluruh Indonesia. Produk fisik, produk digital (pulsa dan kuota), pesanan makanan instan, promo, hingga cerita toko hadir dalam satu tempat. Sudah terintegrasi dengan payment gateway untuk pembayaran yang aman dan praktis, serta mendukung pengiriman lewat berbagai kurir seperti J&T, JNE, SiCepat, hingga GoSend (Gojek), lengkap dengan pelacakan pesanan.",
                     stats: [
                         { value: "5", label: "Modul" },
                         { value: "3 + 1", label: "Peran + Mitra" },
@@ -344,8 +344,8 @@ export const translations = {
                     caseStudyContent: {
                         overview: "Mall UMKM adalah marketplace mobile-first tempat pelaku UMKM membuka toko sendiri dan pembeli berbelanja langsung dari pembuatnya. Platform ini punya peran pembeli, penjual, dan admin, ditambah akun Mitra (afiliator), dengan modul Produk, UMKM Digital, UMKM Instan, UMKM Promo, dan UMKM Cerita.",
                         challenges: "Menangani beberapa jenis pesanan (fisik, digital, dan makanan instan) dalam satu alur checkout, sambil menjaga pembayaran, pengiriman, dan pembagian profit tiap pihak tetap konsisten dan bisa diaudit.",
-                        solutions: "Membangun backend Laravel yang modular dengan pembayaran lewat QRIS, transfer bank, dan dompet UMKM Pay, integrasi pengiriman dan pelacakan, moderasi produk, chat admin-penjual, ulasan toko terverifikasi dari pesanan selesai, serta sistem bagi hasil profit yang mencatat setiap pembagian sebagai entri buku besar.",
-                        results: "Platform berjalan dengan toko terverifikasi, pembayaran aman, dan pengiriman yang bisa dilacak, dan masih terus dikembangkan dengan fitur baru yang dirilis bertahap."
+                        solutions: "Membangun backend Laravel yang modular dengan payment gateway terintegrasi (QRIS, transfer bank, dan dompet UMKM Pay), integrasi pengiriman dengan kurir J&T, JNE, SiCepat, dan GoSend (Gojek) beserta pelacakan paket, moderasi produk, chat admin-penjual, ulasan toko terverifikasi dari pesanan selesai, serta sistem bagi hasil profit yang mencatat setiap pembagian sebagai entri buku besar.",
+                        results: "Platform berjalan dengan toko terverifikasi, pembayaran aman lewat payment gateway terintegrasi, serta pengiriman melalui J&T, JNE, SiCepat, dan GoSend (Gojek) yang bisa dilacak, dan masih terus dikembangkan dengan fitur baru yang dirilis bertahap."
                     }
                 },
                 {
@@ -442,21 +442,21 @@ export const translations = {
                 },
                 {
                     category: "MENTOR & PEMATERI",
-                    title: "Mentor Digital Marketing",
+                    title: "Mentor Digital Marketing — Program Siap Kerja SkillHub",
                     organization: "Siap Kerja SkillHub Kemnaker",
                     period: "November 2026 · 5 hari",
-                    description: "Menjadi mentor dan pemateri di program Siap Kerja SkillHub Kementerian Ketenagakerjaan (Kemnaker), membawakan pelatihan Digital Marketing selama lima hari di Kabupaten Cirebon. Sesi memadukan teori dan praktik langsung agar peserta siap bersaing di dunia kerja digital.",
+                    description: "Dipercaya sebagai mentor dan pemateri pada program Siap Kerja SkillHub yang diselenggarakan Kementerian Ketenagakerjaan (Kemnaker) di Kabupaten Cirebon. Selama lima hari, saya membawakan pelatihan Digital Marketing untuk membekali peserta dengan keterampilan pemasaran digital yang dibutuhkan dunia kerja, melalui kombinasi pemaparan konsep, praktik langsung, dan tugas mandiri.",
                     highlights: [
-                        "Menyampaikan materi Digital Marketing selama 5 hari, termasuk layanan pelanggan digital.",
-                        "Membimbing sesi praktik dan tugas individu, seperti analisis kompetitor.",
+                        "Membawakan materi Digital Marketing selama 5 hari, mencakup layanan pelanggan digital serta pelayanan pelanggan dan penanganan keluhan.",
+                        "Memandu sesi praktik langsung agar peserta dapat menerapkan materi secara nyata.",
+                        "Memberikan tugas individu berupa analisis kompetitor untuk melatih kemampuan membaca pasar.",
+                        "Mendampingi peserta dan memberikan bimbingan selama pelatihan berlangsung.",
                     ],
                     tags: ["Digital Marketing", "Customer Service", "Mentoring", "Pelatihan"],
                     photos: [
-                        { src: "/aktivitas-skillhub-1.jpg", caption: "Menyampaikan materi Digital Marketing" },
-                        { src: "/aktivitas-skillhub-2.jpg", caption: "Sesi praktik bersama peserta" },
-                        { src: "/aktivitas-skillhub-3.jpg", caption: "Peserta mengerjakan tugas analisis kompetitor" },
-                        { src: "/aktivitas-skillhub-4.jpg", caption: "Sesi layanan pelanggan digital" },
-                        { src: "/aktivitas-skillhub-5.jpg", caption: "Foto bersama peserta" },
+                        { src: "/aktivitas-skillhub-1.jpg", caption: "Menyampaikan materi Digital Marketing kepada peserta" },
+                        { src: "/aktivitas-skillhub-4.jpg", caption: "Pemaparan materi layanan pelanggan digital" },
+                        { src: "/aktivitas-skillhub-5.jpg", caption: "Foto bersama peserta pelatihan" },
                     ],
                 },
             ],
