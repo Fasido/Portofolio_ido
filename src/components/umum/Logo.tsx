@@ -21,19 +21,17 @@ export default function Logo({ size = 40, className = "" }: LogoProps) {
       className={`flex items-center justify-center transform-gpu antialiased ${className}`}
       style={{ width: size, height: size }}
     >
-      {/* Memanggil gambar logo.gif langsung dari folder public */}
-      <img 
-        src="/logo.gif" 
-        alt="Logo Animasi" 
-        // Trik CSS: invert mengubah hitam jadi putih, tapi merusak warna. 
-        // hue-rotate-180 mengembalikan warna (hue) ke aslinya!
-        className="dark:invert dark:hue-rotate-180"
-        style={{ 
-          width: '100%', 
-          height: '100%', 
-          objectFit: 'contain',
+      {/* Logo = foto profil bulat (public/logo-fasido.png) */}
+      <img
+        src="/logo-fasido.png"
+        alt="Logo Fasido"
+        className="rounded-full"
+        style={{
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
           transform: 'translateZ(0)'
-        }} 
+        }}
       />
     </motion.div>
   );

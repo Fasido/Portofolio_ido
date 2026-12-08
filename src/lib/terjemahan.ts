@@ -58,6 +58,27 @@ export const translations = {
             sourceCode: "Code",
             items: [
                 {
+                    category: "MARKETPLACE",
+                    title: "Mall UMKM",
+                    description: "A marketplace that connects local MSMEs (UMKM) directly with buyers across Indonesia. It brings physical products, digital products (credit and data packages), instant food orders, promos, and store stories into a single place, with secure payment and trackable shipping.",
+                    stats: [
+                        { value: "5", label: "Modules" },
+                        { value: "3 + 1", label: "Roles + Partner" },
+                        { value: "Laravel 12", label: "Framework" },
+                    ],
+                    tech: ["Laravel 12", "PHP", "MySQL", "Tailwind CSS", "Alpine.js", "Blade"],
+                    caseStudy: "Read Case Study",
+                    liveUrl: "#",
+                    codeUrl: "https://github.com/Fasido/",
+                    image: "/mallumkm.jpg",
+                    caseStudyContent: {
+                        overview: "Mall UMKM is a mobile-first marketplace where MSME owners open their own stores and buyers shop directly from the makers. The platform has buyer, seller, and admin roles, plus Partner (affiliator) accounts, and is organized into Products, UMKM Digital, UMKM Instan, UMKM Promo, and UMKM Cerita.",
+                        challenges: "Handling several kinds of orders (physical, digital, and instant food) in one checkout, while keeping payments, shipping, and each party's share of the profit consistent and auditable.",
+                        solutions: "Built a modular Laravel backend with payments via QRIS, bank transfer, and UMKM Pay wallet, shipping and tracking integration, product moderation, admin-seller chat, verified store reviews from completed orders, and a profit-sharing system that records every split as a ledger entry.",
+                        results: "A working platform with verified stores, secure payment, and trackable shipping, still under active development with new features shipped in phases."
+                    }
+                },
+                {
                     category: "RIDE-SHARING",
                     title: "SIPOLIN",
                     description: "A modern ride-sharing and on-demand service application designed specifically to simplify mobility and daily activities around the campus. It offers a seamless booking experience with an elegant UI, fast performance, and a fully responsive design.",
@@ -178,7 +199,7 @@ export const translations = {
         },
         contact: {
             title: "Let's Collaborate",
-            subtitle: "Have a project in mind? Let's work together to create something amazing.",
+            subtitle: "Have a project in mind? Let's  work together to create something amazing.",
             directEmail: "Direct Email",
             email: "Fasidosir@gmail.com",
             socialLinks: "Social Links",
@@ -261,6 +282,27 @@ export const translations = {
             liveDemo: "Live Demo",
             sourceCode: "Code",
             items: [
+                {
+                    category: "MARKETPLACE",
+                    title: "Mall UMKM",
+                    description: "Marketplace yang menghubungkan UMKM lokal langsung dengan pembeli di seluruh Indonesia. Produk fisik, produk digital (pulsa dan kuota), pesanan makanan instan, promo, hingga cerita toko hadir dalam satu tempat, dengan pembayaran aman dan pengiriman yang bisa dilacak.",
+                    stats: [
+                        { value: "5", label: "Modul" },
+                        { value: "3 + 1", label: "Peran + Mitra" },
+                        { value: "Laravel 12", label: "Framework" },
+                    ],
+                    tech: ["Laravel 12", "PHP", "MySQL", "Tailwind CSS", "Alpine.js", "Blade"],
+                    caseStudy: "Baca Studi Kasus",
+                    liveUrl: "#",
+                    codeUrl: "https://github.com/Fasido/",
+                    image: "/mallumkm.jpg",
+                    caseStudyContent: {
+                        overview: "Mall UMKM adalah marketplace mobile-first tempat pelaku UMKM membuka toko sendiri dan pembeli berbelanja langsung dari pembuatnya. Platform ini punya peran pembeli, penjual, dan admin, ditambah akun Mitra (afiliator), dengan modul Produk, UMKM Digital, UMKM Instan, UMKM Promo, dan UMKM Cerita.",
+                        challenges: "Menangani beberapa jenis pesanan (fisik, digital, dan makanan instan) dalam satu alur checkout, sambil menjaga pembayaran, pengiriman, dan pembagian profit tiap pihak tetap konsisten dan bisa diaudit.",
+                        solutions: "Membangun backend Laravel yang modular dengan pembayaran lewat QRIS, transfer bank, dan dompet UMKM Pay, integrasi pengiriman dan pelacakan, moderasi produk, chat admin-penjual, ulasan toko terverifikasi dari pesanan selesai, serta sistem bagi hasil profit yang mencatat setiap pembagian sebagai entri buku besar.",
+                        results: "Platform berjalan dengan toko terverifikasi, pembayaran aman, dan pengiriman yang bisa dilacak, dan masih terus dikembangkan dengan fitur baru yang dirilis bertahap."
+                    }
+                },
                 {
                     category: "RIDE-SHARING",
                     title: "SIPOLIN",
