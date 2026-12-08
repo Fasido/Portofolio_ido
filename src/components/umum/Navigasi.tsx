@@ -12,6 +12,7 @@ const navLinks = [
   { key: "about", href: "#about" },
   { key: "projects", href: "#projects" },
   { key: "achievements", href: "#achievements" },
+  { key: "activities", href: "#activities" },
   { key: "journey", href: "#journey" },
   { key: "contact", href: "#contact" },
 ] as const;

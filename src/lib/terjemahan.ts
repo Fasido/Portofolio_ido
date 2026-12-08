@@ -5,6 +5,7 @@ export const translations = {
             about: "ABOUT",
             projects: "PROJECTS",
             achievements: "ACHIEVEMENTS",
+            activities: "ACTIVITIES",
             journey: "JOURNEY",
             contact: "CONTACT",
         },
@@ -148,6 +149,29 @@ export const translations = {
                 },
             ],
         },
+        activities: {
+            title: "ACTIVITIES",
+            subtitle: "Beyond code: roles and activities I take part in outside of building software.",
+            viewPhoto: "View photo",
+            items: [
+                {
+                    category: "ASSESSOR & INVIGILATOR",
+                    title: "Pre-PKL Initial Competency Test",
+                    organization: "SMK Samudra Nusantara",
+                    period: "November 2026",
+                    description: "Served as an assessor and invigilator for the Theory and Practical Initial Competency Test (Uji Kompetensi Awal) held before the industrial placement (Pra-PKL) for the Computer and Telecommunication Network Engineering (TJKT) program, Academic Year 2026/2027.",
+                    highlights: [
+                        "Invigilated the Microsoft Office practical exam (Excel and Word).",
+                        "Assessed students' practical results during the test.",
+                    ],
+                    tags: ["Microsoft Excel", "Microsoft Word", "Assessment", "Invigilation"],
+                    photos: [
+                        { src: "/aktivitas-ukk-1.jpg", caption: "Event documentation" },
+                        { src: "/aktivitas-ukk-2.jpg", caption: "Invigilating the Office practical exam" },
+                    ],
+                },
+            ],
+        },
         journey: {
             title: "MY JOURNEY",
             subtitle: "A timeline of my professional and academic milestones.",
@@ -230,6 +254,7 @@ export const translations = {
             about: "TENTANG",
             projects: "PROYEK",
             achievements: "PENCAPAIAN",
+            activities: "AKTIVITAS",
             journey: "PERJALANAN",
             contact: "KONTAK",
         },
@@ -369,6 +394,29 @@ export const translations = {
                     image: "/pencapaian.png",
                     galleryImages: [
                         { src: "/rank-immortal.png", caption: "Rank Immortal" },
+                    ],
+                },
+            ],
+        },
+        activities: {
+            title: "AKTIVITAS",
+            subtitle: "Di luar kode: peran dan kegiatan yang saya ikuti di luar membangun perangkat lunak.",
+            viewPhoto: "Lihat foto",
+            items: [
+                {
+                    category: "PENILAI & PENGAWAS",
+                    title: "Uji Kompetensi Awal Pra-PKL",
+                    organization: "SMK Samudra Nusantara",
+                    period: "November 2026",
+                    description: "Menjadi penilai dan pengawas pada Tes Teori dan Praktik Uji Kompetensi Awal sebelum Praktik Kerja Lapangan (Pra-PKL) Program Keahlian Teknik Jaringan Komputer dan Telekomunikasi (TJKT), Tahun Pelajaran 2026/2027.",
+                    highlights: [
+                        "Mengawasi ujian praktik Microsoft Office (Excel dan Word).",
+                        "Menilai hasil praktik siswa selama tes berlangsung.",
+                    ],
+                    tags: ["Microsoft Excel", "Microsoft Word", "Penilaian", "Pengawasan"],
+                    photos: [
+                        { src: "/aktivitas-ukk-1.jpg", caption: "Dokumentasi kegiatan" },
+                        { src: "/aktivitas-ukk-2.jpg", caption: "Mengawasi ujian praktik Office" },
                     ],
                 },
             ],
