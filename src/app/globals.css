@@ -712,3 +712,48 @@ section, div[style*="overflow-y"] {
     -webkit-text-stroke: 2px #0a0a0a !important;
   }
 }
+
+/* ===== Bagian Aktivitas: warna mengikuti tema ===== */
+[data-theme="dark"] {
+  --akt-card: rgba(24, 24, 27, 0.8);
+  --akt-border: rgba(39, 39, 42, 0.5);
+  --akt-border-hover: #3f3f46;
+  --akt-title: #ffffff;
+  --akt-text: #a1a1aa;
+  --akt-text-strong: #d4d4d8;
+  --akt-dot: #71717a;
+  --akt-chip-border: #27272a;
+  --akt-badge-border: #3f3f46;
+  --akt-photo-bg: #18181b;
+  --akt-gap: #27272a;
+  --akt-photo-opacity: 0.8;
+}
+
+[data-theme="light"] {
+  --akt-card: #ffffff;
+  --akt-border: #d4d4d8;
+  --akt-border-hover: #a1a1aa;
+  --akt-title: #0a0a0a;
+  --akt-text: #52525b;
+  --akt-text-strong: #3f3f46;
+  --akt-dot: #71717a;
+  --akt-chip-border: #c4c4c8;
+  --akt-badge-border: #a1a1aa;
+  --akt-photo-bg: #e4e4e7;
+  --akt-gap: #d4d4d8;
+  --akt-photo-opacity: 1;
+}
+
+.akt-section { background: var(--background); }
+.akt-card { background: var(--akt-card); border: 1px solid var(--akt-border); }
+.akt-card:hover { border-color: var(--akt-border-hover); }
+.akt-title { color: var(--akt-title); }
+.akt-text { color: var(--akt-text); }
+.akt-text-strong { color: var(--akt-text-strong); }
+.akt-dot { background: var(--akt-dot); }
+.akt-badge { border: 1px solid var(--akt-badge-border); color: var(--akt-text); }
+.akt-chip { border: 1px solid var(--akt-chip-border); color: var(--akt-text); }
+.akt-photos { background: var(--akt-gap); border-color: var(--akt-gap); }
+.akt-photo { background: var(--akt-photo-bg); }
+.akt-photo img { opacity: var(--akt-photo-opacity); }
+.akt-photo:hover img { opacity: 1; }

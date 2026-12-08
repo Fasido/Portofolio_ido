@@ -69,7 +69,7 @@ export const translations = {
                     ],
                     tech: ["Laravel 12", "PHP", "MySQL", "Tailwind CSS", "Alpine.js", "Blade"],
                     caseStudy: "Read Case Study",
-                    liveUrl: "#",
+                    liveUrl: "https://mall-umkm.com",
                     codeUrl: "https://github.com/Fasido/",
                     image: "/mallumkm.jpg",
                     caseStudyContent: {
@@ -168,6 +168,7 @@ export const translations = {
                     photos: [
                         { src: "/aktivitas-ukk-1.jpg", caption: "Event documentation" },
                         { src: "/aktivitas-ukk-2.jpg", caption: "Invigilating the Office practical exam" },
+                        { src: "/aktivitas-ukk-3.jpg", caption: "Group photo with the exam participants" },
                     ],
                 },
             ],
@@ -318,7 +319,7 @@ export const translations = {
                     ],
                     tech: ["Laravel 12", "PHP", "MySQL", "Tailwind CSS", "Alpine.js", "Blade"],
                     caseStudy: "Baca Studi Kasus",
-                    liveUrl: "#",
+                    liveUrl: "https://mall-umkm.com",
                     codeUrl: "https://github.com/Fasido/",
                     image: "/mallumkm.jpg",
                     caseStudyContent: {
@@ -417,6 +418,7 @@ export const translations = {
                     photos: [
                         { src: "/aktivitas-ukk-1.jpg", caption: "Dokumentasi kegiatan" },
                         { src: "/aktivitas-ukk-2.jpg", caption: "Mengawasi ujian praktik Office" },
+                        { src: "/aktivitas-ukk-3.jpg", caption: "Foto bersama peserta ujian" },
                     ],
                 },
             ],

@@ -92,7 +92,7 @@ export default function BagianAktivitas() {
   return (
     <section
       id="activities"
-      className="py-24 sm:py-32 bg-[#0a0a0a]"
+      className="akt-section py-24 sm:py-32"
       style={{ fontFamily: "var(--font-geist-sans), system-ui, sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-6">
@@ -104,13 +104,13 @@ export default function BagianAktivitas() {
         >
           <motion.h2
             variants={itemVariants}
-            className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight mb-4 text-center"
+            className="text-4xl sm:text-5xl lg:text-6xl font-black akt-title tracking-tight mb-4 text-center"
           >
             {t.activities.title}
           </motion.h2>
           <motion.p
             variants={itemVariants}
-            className="text-zinc-400 max-w-xl mb-16 leading-relaxed text-center mx-auto"
+            className="akt-text max-w-xl mb-16 leading-relaxed text-center mx-auto"
           >
             {t.activities.subtitle}
           </motion.p>
@@ -124,19 +124,19 @@ export default function BagianAktivitas() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.1 }}
               transition={{ duration: 0.7, delay: index * 0.1 }}
-              className="overflow-hidden bg-zinc-900/80 border border-zinc-800/50 rounded-3xl hover:border-zinc-700 transition-colors duration-500"
+              className="akt-card overflow-hidden rounded-3xl transition-colors duration-500"
             >
               <div className="grid grid-cols-1 lg:grid-cols-2">
                 <div className="p-8 sm:p-10 flex flex-col">
-                  <span className="self-start inline-block px-3 py-1 border border-zinc-700 text-[10px] font-bold tracking-[0.2em] text-zinc-400 mb-6">
+                  <span className="akt-badge self-start inline-block px-3 py-1 text-[10px] font-bold tracking-[0.2em] mb-6">
                     {item.category}
                   </span>
 
-                  <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight mb-4">
+                  <h3 className="text-2xl sm:text-3xl font-black akt-title tracking-tight mb-4">
                     {item.title}
                   </h3>
 
-                  <div className="flex flex-wrap gap-x-5 gap-y-2 mb-6 text-sm text-zinc-400">
+                  <div className="akt-text flex flex-wrap gap-x-5 gap-y-2 mb-6 text-sm">
                     <span className="inline-flex items-center gap-2">
                       <MapPin size={14} />
                       {item.organization}
@@ -147,12 +147,12 @@ export default function BagianAktivitas() {
                     </span>
                   </div>
 
-                  <p className="text-zinc-400 leading-relaxed mb-6">{item.description}</p>
+                  <p className="akt-text leading-relaxed mb-6">{item.description}</p>
 
                   <ul className="space-y-2 mb-8">
                     {item.highlights.map((h, i) => (
-                      <li key={i} className="flex gap-3 text-sm text-zinc-300 leading-relaxed">
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-500" />
+                      <li key={i} className="akt-text-strong flex gap-3 text-sm leading-relaxed">
+                        <span className="akt-dot mt-2 h-1.5 w-1.5 shrink-0 rounded-full" />
                         {h}
                       </li>
                     ))}
@@ -162,7 +162,7 @@ export default function BagianAktivitas() {
                     {item.tags.map((tag, i) => (
                       <span
                         key={i}
-                        className="px-3 py-1.5 border border-zinc-800 rounded-full text-xs font-medium text-zinc-400 tracking-wider"
+                        className="akt-chip px-3 py-1.5 rounded-full text-xs font-medium tracking-wider"
                       >
                         {tag}
                       </span>
@@ -170,13 +170,13 @@ export default function BagianAktivitas() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-2 gap-px bg-zinc-800 border-t lg:border-t-0 lg:border-l border-zinc-800">
+                <div className="akt-photos grid grid-cols-2 gap-px border-t lg:border-t-0 lg:border-l">
                   {item.photos.map((photo, i) => (
                     <button
                       key={i}
                       onClick={() => setActivePhoto(photo)}
                       aria-label={`${t.activities.viewPhoto}: ${photo.caption}`}
-                      className={`group relative overflow-hidden bg-zinc-900 text-left ${
+                      className={`akt-photo group relative overflow-hidden text-left ${
                         i === 0 ? "col-span-2 h-56 sm:h-72" : "h-56 sm:h-64"
                       }`}
                     >
@@ -185,7 +185,7 @@ export default function BagianAktivitas() {
                         alt={photo.caption}
                         fill
                         unoptimized={true}
-                        className="object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
+                        className="object-cover group-hover:scale-105 transition-all duration-700"
                       />
                       <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/80 to-transparent">
                         <span className="text-xs text-zinc-200">{photo.caption}</span>
